@@ -4874,6 +4874,13 @@
         "date": "2026-10-13T07:26:46.437318Z",
         "sha512sum": "156149f92f092340ec0edbca5b4946f95041f39c96a870b008f96ec5a05fcf52011390c34c5d5d42f5b71957c5af705dc1e87753ed576768c017ae103ae69383",
         "requires": ">=24.10.0"
+      },
+      {
+        "version": "0.5.5",
+        "url": "https://registry.nextflow.io/api/v1/plugins/nf-anndata/0.5.5/download/nf-anndata-0.5.5.zip",
+        "date": "2026-12-01T08:14:50.233503Z",
+        "sha512sum": "f43abeb838f7de53f0970567d51b124cd80fd568925d9d4c8afcf6cc66c13bd679852ee373e81d46d44a54acd06c229870598c142a3c0e3a1697bbdc51f7ce19",
+        "requires": ">=24.10.0"
       }
     ]
   },
