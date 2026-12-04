@@ -3200,6 +3200,13 @@
         "date": "2026-04-30T22:53:07.645967Z",
         "sha512sum": "5d3d4e24d72f3fe0b61186b60d0959e8a4da8716b65aeed8258a905c4dbe6c6fe8c57c11af9e40581c2008d0bcae2d6bf15626176e40d3e80b20ae791f57e809",
         "requires": ">=24.10.0"
+      },
+      {
+        "version": "1.1.4",
+        "url": "https://registry.nextflow.io/api/v1/plugins/nf-quilt/1.1.4/download/nf-quilt-1.1.4.zip",
+        "date": "2026-12-04T07:17:28.008480Z",
+        "sha512sum": "3933c76e5b76e27e73e5e3064d7870087601e118be60a90a48c30878e1b2a625cc2cad1f7c7fbd29f90705a0220ab5c96891a6fe677ca3ab8c54e68e6aa8eb14",
+        "requires": ">=24.10.0"
       }
     ]
   },
