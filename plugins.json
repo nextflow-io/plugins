@@ -5133,6 +5133,13 @@
         "date": "2026-11-03T04:09:31.563537Z",
         "sha512sum": "6e11ab54f25bb778a72e6847e456c0779fb2be7e0a72fcaacbd52075ca03893e3688475d3d68529faba0986276015dc2ccc53980a6e561d014e8f7f2ff8380a6",
         "requires": ">=25.04.0"
+      },
+      {
+        "version": "1.0.0",
+        "url": "https://registry.nextflow.io/api/v1/plugins/nf-diff/1.0.0/download/nf-diff-1.0.0.zip",
+        "date": "2026-12-07T17:33:40.982930Z",
+        "sha512sum": "d17a1e84b09c9c0c5505591fb6bf7ae92d8d9a833f9a599d5153f663d212ba7544d3b1a618a249484fce412ab8dc532e3ac7284e62cda00011078f58c849d6cf",
+        "requires": ">=25.04.0"
       }
     ]
   }
