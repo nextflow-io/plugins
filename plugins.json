@@ -4472,6 +4472,13 @@
         "date": "2026-07-23T10:01:28.656611Z",
         "sha512sum": "b61a46c451c8a0460201679d058c8c1e0b682df086b98b9096565f44fd95b1591db74195baad0083227220ba219e97635d2c5eab79e55c18d61f2d38c19e3658",
         "requires": ">=24.11.0-edge"
+      },
+      {
+        "version": "0.1.0",
+        "url": "https://registry.nextflow.io/api/v1/plugins/nf-aspera/0.1.0/download/nf-aspera-0.1.0.zip",
+        "date": "2026-12-14T16:05:59.337686Z",
+        "sha512sum": "47b6afadf28fcc3dec2efcde0697576b87f420bf709ebc6556f39de82fba7dde0d2801b8a455bea8577502338e95a3ba205f17b8c14ee86b296e9148eb9f0651",
+        "requires": ">=24.11.0-edge"
       }
     ]
   },
