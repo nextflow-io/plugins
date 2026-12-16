@@ -4270,6 +4270,13 @@
         "date": "2026-12-16T18:17:51.231716Z",
         "sha512sum": "333204500f95b01d1aa2ef305da206e1f272b38f5873bee8ac0135cdb9f07735d09222ec6eebc50bc55808da57dba5c4624f2b9a08ebddc8beb9627a70af129c",
         "requires": ">=24.10.0"
+      },
+      {
+        "version": "2.0.0",
+        "url": "https://registry.nextflow.io/api/v1/plugins/nf-fgbio/2.0.0/download/nf-fgbio-2.0.0.zip",
+        "date": "2026-12-16T20:56:20.859547Z",
+        "sha512sum": "7c80a70f3b4c39ebecd71b67ede03e354d3fe11138670e07f61a799e916fc6f89eee5e3d57ab391a247ede071b360981eb3c2c3afbb35c59a12e01b0d0bf7f79",
+        "requires": ">=24.10.0"
       }
     ]
   },
